@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AntonOS • Terminal Portfolio</title>
+    <meta
+      name="description"
+      content="Anton Dimitrov • Terminal-style interactive portfolio"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="wrap">
+      <div class="topbar">
+        <a class="brand" href="#">
+          <div class="logo"></div>
+          <span>AntonOS • Terminal</span>
+        </a>
+        <div class="actions">
+          <span class="chip"
+            >Tip: press <span class="kbd">Tab</span> to autocomplete</span
+          >
+          <button class="btn" id="btn-theme">Toggle Theme</button>
+          <button class="btn" id="btn-clear">Clear</button>
+        </div>
+      </div>
+
+      <section class="terminal">
+        <div class="term-header">
+          <div class="window-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="title">portfolio.exe</div>
+        </div>
+
+        <div id="screen" class="screen"></div>
+
+        <div class="prompt">
+          <span class="prefix">anton@os<span class="muted">:~$</span></span>
+          <div class="input">
+            <input
+              id="cmd"
+              type="text"
+              autocomplete="off"
+              spellcheck="false"
+              aria-label="Command input"
+            />
+          </div>
+        </div>
+      </section>
+
+      <div class="footer">
+        Built by Anton Dimitrov • Source on
+        <a href="https://github.com/AntonDimtrov" target="_blank" class="link"
+          >GitHub ↗</a
+        >
+      </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
